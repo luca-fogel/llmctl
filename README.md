@@ -1,5 +1,7 @@
 # llmctl
 
+[![CI](https://github.com/luca-fogel/llmctl/actions/workflows/ci.yml/badge.svg)](https://github.com/luca-fogel/llmctl/actions/workflows/ci.yml)
+
 See which local LLMs are holding your Mac's RAM, and free them.
 
 A ~500-line Python CLI with no dependencies, plus an optional menu bar app that
